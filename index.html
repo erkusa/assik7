@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Saguyev Yerkebulan</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+  <header>
+    <nav>
+      <button onclick="showSection('part1')">Part 1</button>
+      <button onclick="showSection('part2')">Part 2</button>
+      <button onclick="showSection('part3')">Part 3</button>
+      <button onclick="showSection('part4')">Part 4</button>
+      <button onclick="showSection('part5')">Part 5</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="part1" class="content-section">
+      <h2>Part 1</h2>
+      <p>open console</p>
+
+      <p id="byId">selected by id</p>
+      <p class="byClass">selected by class</p>
+      <p>selected by tag</p>
+      <button id="styleChange">change</button>
+    </section>
+
+    <section id="part2" class="content-section hidden">
+      <h2>Part 2</h2>
+
+      <p id="hideShowText">hide or show</p>
+      <button id="hideBtn">hide</button>
+      <button id="showBtn">show</button>
+      <button id="toggleBtn">toggle</button>
+
+      <img id="fadeImage" src="https://blog.global-guide.org/wp-content/uploads/2025/02/111-131.jpg" alt="Example">
+      <br>
+      <button id="fadeInBtn">fade in</button>
+      <button id="fadeOutBtn">fade out</button>
+      <button id="fadeToggleBtn">fade toggle</button>
+
+      <button id="slideUpBtn">slide up</button>
+      <button id="slideDownBtn">slide down</button>
+      <button id="slideToggleBtn">slide toggle</button>
+
+      <div id="panel" style="width: 300px; background: #ac1616; padding: 10px; margin-top: 10px;">
+          <p>panel content</p>
+      </div>
+    </section>
+
+    <section id="part3" class="content-section hidden">
+      <h2>Part 3</h2>
+
+      <ul id="list">
+        <li>item</li>
+      </ul>
+      <button id="addItem">add item</button>
+      <button id="removeItem">remove item</button> <br>
+
+      <img id="changeImg" src="https://st3.depositphotos.com/2683099/36102/i/450/depositphotos_361020344-stock-photo-astana-kazakhstan-night-view-city.jpg" alt="image">
+      <br>
+      <a id="myLink" href="https://google.com" target="_blank">visit google</a><br>
+      <button id="changeImgBtn">change image</button>
+      <button id="changeLinkBtn">change link</button>
+      <br> <br>
+      <form>
+        <input type="text" id="nameInput" placeholder="enter name" />
+        <input type="email" id="emailInput" placeholder="enter email" />
+      </form>
+        <p>name: <span id="showName"></span></p>
+        <p>email: <span id="showEmail"></span></p>
+    </section>
+
+    <section id="part4" class="content-section hidden">
+      <h2>Part 4</h2>
+
+      <div id="animateBox"></div>
+      <button id="animateBasic">basic</button>
+      <button id="animateSteps">sequential</button>
+      <button id="animateCombo">combined</button>
+    </section>
+
+    <section id="part5" class="content-section hidden">
+      <h2>Part 5</h2>
+      <div class="gallery">
+        <img class="thumb" src="https://pibig.info/uploads/posts/2022-11/1668535091_1-pibig-info-p-alma-ata-pinterest-1.jpg" alt="">
+        <img class="thumb" src="https://st2.depositphotos.com/1736422/5338/i/450/depositphotos_53387093-stock-photo-city-of-almaty.jpg" alt="">
+        <img class="thumb" src="https://st2.depositphotos.com/4667247/7721/i/450/depositphotos_77212007-stock-photo-night-city-of-almaty.jpg" alt="">
+      </div>
+      <div id="largeImageContainer">
+        <img id="largeImage" src="" alt="Large preview">
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
